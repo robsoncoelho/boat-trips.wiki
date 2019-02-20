@@ -1,0 +1,1 @@
+![Home page](https://github.com/robsoncoelho/boat-trips/blob/master/screenshot.png)
